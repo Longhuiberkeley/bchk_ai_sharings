@@ -1,6 +1,8 @@
 
 Author: Long Hui 
 longhui@berkeley.edu
+long hui. applied math. 2015. 
+
 
 The topics I want to cover: 
 
@@ -55,3 +57,18 @@ The POINT that I want that session HIGHLIGHT would have ** in front of it
   - Should you actually automate those work? What's your cost/ reward/ risk matrix looking? 
   - Checklist for LLM automation:
     -  
+
+
+talk about: 
+context rot,
+RAG,
+context engineering, and prompt engineering 
+vibe coding, 
+
+
+how to learn anything,
+use AI to learn anything, with pre prompts 
+use AI to basicallt assume the AI is a autistic ADHD adult where you need to micto manage everything 
+
+
+core skill if LLM, assume its a feasibility study, and ask what can be done. 
