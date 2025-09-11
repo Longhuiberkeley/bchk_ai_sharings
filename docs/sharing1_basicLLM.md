@@ -1,6 +1,8 @@
 
 Author: Long Hui 
 longhui@berkeley.edu
+long hui. applied math. 2015. 
+
 
 The topics I want to cover: 
 
@@ -54,31 +56,38 @@ The POINT that I want that session HIGHLIGHT would have ** in front of it
     - Throwback to good old Big Data error. When everyone wants to get some insight on their business (analytics), is your data/ pipeline ripe for automation/ data analysis? Can you identify the gaps?
   - Should you actually automate those work? What's your cost/ reward/ risk matrix looking? 
   - Checklist for LLM automation:
--  
+    - Clear scope and repetitive work identification
+    - Data/pipeline readiness assessment
+    - Cost/reward/risk analysis
+    - Feasibility study approach
 
+## Additional Topics to Cover
 
-Less organized thoughts:
+### Core Concepts
+- **AI is essentially "finish my sentence"** - understanding the fundamental nature of LLMs
+- AI-friendly formats: .txt, .md preferred; avoid .ppt, .docx, video; PDF is okay
+- Prompt engineering, context engineering, context rot, RAG
+- Common vector database approaches
+- Show example of Ctrl+F vs vector search approach
 
-Introduce how AI is essentially just "finish my setence" 
-Introduce the idea of AI friendly format, eg, .txt, .md, no .ppt, no .docx. no video, , pdf is okay; etc
-What's prompt engineering, context engineering, context rot, RAG, what's some common vector base db, 
-Show example of ctrl +F vs vector approach
+### Learning and Usage
+- How to use AI to learn anything through chatting
+- Engineer perspective: read documentation on tools you're using
+- **Core skill with LLMs: treat as feasibility study** - ask "what can be done?"
 
-How we can use AI to learn anything just by chating. 
+### The AI Landscape
+- Battle of models vs battle of user experience and tools
+- Context windows and conversation management
+- Prompt by role play (AI excels at roles)
+- Micro-management requirements for complex projects
+- Project structure importance when working with AI
 
-Engineer perspective: it's good to read a bit on the tool you are using. 
+### Communication and Best Practices
+- AI prompting is like communication issues (see meme in internet assets)
+- Are you ready to micro-manage AI for complicated tasks?
+- Context window management - start new chats strategically
+- Vibe coding approach
 
-How there are the battle of the *model, and there's battle of user experience, and the tools for AI.
-
-Prompt tips: think about the context windows, like start new chat here and there are recommended. By default convo don't go to another chat session. 
-prompt by role play. AI good at role. 
-Prompt more like feasibility for complicated project. 
-Since you are micro-managing the AI, the structure is important. Eg, project (folder) structure 
-
-AI prompt is kinda like communication issues, see the meme in internet assets
-
-For users, are you ready to micro manage the AI for complicated things? 
-
-Some interesting learning resources: 
-https://ocw.mit.edu/courses/mas-s60-how-to-ai-almost-anything-spring-2025/
-Claude YouTube channel 
+### Learning Resources
+- https://ocw.mit.edu/courses/mas-s60-how-to-ai-almost-anything-spring-2025/
+- Claude YouTube channel
