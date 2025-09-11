@@ -1,6 +1,6 @@
 ---
 theme: seriph
-background: https://source.unsplash.com/1920x1080/?technology,artificial-intelligence
+background: assets/image.png
 class: text-center
 highlighter: shiki
 lineNumbers: false
@@ -30,12 +30,12 @@ Applied Math '15 | Berkeley Club Hong Kong
 
 <v-clicks>
 
-- 🤖 **Models**: How they actually "think" (spoiler: they don't!)
-- 🏢 **Providers**: Who's subsidizing your AI usage?
-- 🛠️ **Agentic AI**: When AI uses tools
-- 💡 **Best Practices**: Treating AI like a smart person with AuDHD
-- 🏭 **Business Cases**: Are you ready for automation?
-- 🎯 **Core Concepts**: "Finish my sentence" fundamentals
+- 🎯 **The Foundation**: What IS an LLM? "Finish my sentence" fundamentals
+- 🌐 **The Landscape**: Models, providers, and economics in 2025
+- 🚀 **The Evolution**: From chat to action - getting things done
+- 🔧 **Behind the Scenes**: What you don't see in web interfaces
+- 💻 **The CLI Revolution**: Direct AI integration and power workflows  
+- 💡 **Practical Implementation**: Communication, automation, and best practices
 
 </v-clicks>
 
@@ -45,9 +45,10 @@ Applied Math '15 | Berkeley Club Hong Kong
 
 <v-clicks>
 
-- Why AI reasoning isn't human reasoning 🧠❌
-- The economics of AI providers 💰
-- How to communicate effectively with AI 🗣️
+- Why AI "reasoning" is actually pattern completion 🎯
+- How AI evolved from chatbots to action-oriented agents 🚀
+- What happens behind the scenes when AI "uses tools" 🔧
+- The CLI revolution changing how power users interact with AI 💻
 - When (and when NOT) to automate with AI 🤖
 
 </v-clicks>
@@ -56,128 +57,308 @@ Applied Math '15 | Berkeley Club Hong Kong
 layout: section
 ---
 
-# Part 1: Models 🤖
-## The Foundation of Understanding
+# Part 1: The Foundation 🎯
+## What IS an LLM?
 
 ---
 
-# Types of Models 📊
-
-<div class="grid grid-cols-2 gap-4">
-
-<div>
-
-## Visual Models 👁️
-- GPT-4V, Claude 3, Gemini Vision
-- Can process images, charts, diagrams
-- Great for document analysis
-
-</div>
-
-<div>
-
-## Text-Only Models 📝
-- GPT-3.5, Claude Instant
-- Faster, cheaper
-- Perfect for text tasks
-
-</div>
-
-</div>
-
-**Image Placeholder**: Model comparison chart showing capabilities and costs
-
----
-
-# 🚨 Key Insight: "Thinking" Isn't Thinking
+# 🎯 AI is "Finish My Sentence"
 
 <v-clicks>
 
-- **Human solving $5x + 3 = 13$:**
-  1. Subtract 3 from both sides: $5x = 10$
-  2. Divide by 5: $x = 2$ ✅
+## The Fundamental Nature
+- AI predicts the next word/token
+- Everything builds from this simple principle
+- **Not reasoning, not understanding—pattern completion**
 
-- **DeepSeek R1 might "think":**
-  - "Hmm, 4 is TOO BIG, can't be the answer"
-  - "Let me try 2... yes that works!"
-  - Often **KNOWS the answer magically** then creates fake reasoning
+## This Explains Everything:
+- Why AI can seem magical but make basic errors
+- Why context matters so much
+- Why prompting techniques work
+- Why AI excels at format following
+- Why "more thinking" helps performance
 
 </v-clicks>
 
-<div class="mt-8 p-4 bg-red-100 rounded-lg">
-💡 <strong>The reasoning process is NOT human-like</strong>
+<div class="mt-8 p-4 bg-purple-100 rounded">
+💡 <strong>Understanding this changes how you use AI</strong>
 </div>
-
-**Image Placeholder**: Side-by-side reasoning comparison diagram
 
 ---
 
-# 📈 BUT: More Tokens = Smarter Results
+# 🧠 Pattern Completion vs Human Reasoning
+
+<div class="grid grid-cols-2 gap-6">
+
+<div class="p-4 bg-blue-100 rounded">
+
+## 👤 Human Math
+**Problem:** $5x + 3 = 13$
+
+**Process:**
+1. Subtract 3: $5x = 10$  
+2. Divide by 5: $x = 2$ ✓
+
+*Logical reasoning from first principles*
+
+</div>
+
+<div class="p-4 bg-yellow-100 rounded">
+
+## 🤖 AI "Reasoning"
+**Problem:** $5x + 3 = 13$
+
+**"Thinking" Process:**
+- "Let me think... if x=4, then 5(4)+3=23, too big"
+- "Try x=2... 5(2)+3=13 ✓"
+- **Often knows answer first, then creates reasoning**
+
+*Pattern matching with self-help "thinking" tokens*
+
+</div>
+
+</div>
 
 <v-clicks>
 
-- AI gets better with more "thinking" tokens
-- Even if the reasoning is fake, performance improves
+## The Key Insight:
+- AI doesn't reason → it recognizes patterns and generates helpful self-talk
+- More "thinking" tokens = more chances to self-correct
+- **This is why prompting techniques work so well**
+
+</v-clicks>
+
+---
+
+# 📈 Why "Multi-Shot Self-Help" Works
+
+<v-clicks>
+
+## What is "One-Shot"?
+- **One-shot**: AI gets ONE attempt, no do-overs
+- Like taking a test where you can't change your answer
+
+## Multi-Shot Self-Help:
+- AI generates internal dialogue to help itself
+- More "thinking" tokens = more chances to self-correct  
 - Quality scales with computational effort
+- Like giving yourself more drafts on an essay
+- **Even fake reasoning helps AI self-correct**
 
 </v-clicks>
 
-<div class="mt-8">
-
-```mermaid
-graph LR
-    A[Few Tokens] --> B[Basic Answer]
-    C[Many Tokens] --> D[Better Answer]
-    E[Lots of Tokens] --> F[Best Answer]
-```
-
+<div class="mt-8 p-4 bg-green-100 rounded-lg">
+💡 <strong>Practical Tip:</strong> Let AI "think out loud" for better results - don't rush to the answer
 </div>
-
-**Image Placeholder**: Token spending vs performance curve graph
 
 ---
 
-# Context Windows 🪟
+# 🧠 Chain of Thought: Leveraging Pattern Completion
 
-<div class="grid grid-cols-2 gap-4">
+<div class="grid grid-cols-2 gap-6">
+
+<div class="p-4 bg-red-100 rounded">
+
+## ❌ Without CoT
+"Sarah has 3 apples. She gives away 1/3 of them. How many does she have left?"
+
+**AI Response:** "2 apples"
+*(wrong - didn't show thinking)*
+
+</div>
+
+<div class="p-4 bg-green-100 rounded">
+
+## ✅ With CoT
+"Sarah has 3 apples. She gives away 1/3 of them. How many does she have left? **Think step by step.**"
+
+**AI Response:**
+"Let me work through this:
+- Sarah starts with 3 apples
+- 1/3 of 3 apples = 1 apple given away
+- 3 - 1 = 2 apples left"
+
+</div>
+
+</div>
+
+<v-clicks>
+
+## Why CoT Works with Pattern Completion:
+- **Forces more "thinking" tokens** - gives AI more chances to self-correct
+- **Activates step-by-step patterns** - AI has seen this format in training
+- **Makes errors visible** - you can spot where reasoning breaks down
+- **Builds on multi-shot self-help** - structured internal dialogue
+
+</v-clicks>
+
+---
+
+# 🔍 Advanced Pattern Applications: RAG & Vector Search
+
+<div class="grid grid-cols-2 gap-6">
 
 <div>
+
+## Vector Similarity Magic ✨
+**"I want to eat chicken"** is **closer** to **"I am hungry"**
+than to **"Let's do homework"**
+
+**Traditional Search:**
+- Exact text matching only
+- "stomach pain" ≠ "abdominal discomfort"
+
+**Vector Search:**  
+- **Pattern recognition in meaning space**
+- Finds "abdominal discomfort" when you search "stomach pain"
+
+</div>
+
+<div>
+
+## RAG: Smart Context Retrieval
+**The Problem:** AI pattern completion needs relevant patterns
+
+**The Solution:** Feed the right patterns
+1. **Convert question** → vector pattern
+2. **Find similar content** in your knowledge base
+3. **Feed relevant context** to LLM
+4. **LLM completes pattern** with your specific info
+
+</div>
+
+</div>
+
+<v-clicks>
+
+## How RAG Leverages Pattern Completion:
+- **Provides relevant training-like patterns** for the current task
+- **Context determines completion** - same question, different contexts = different answers  
+- **Extends AI's pattern library** with your private knowledge
+- **Works because AI is fundamentally "finish my sentence"**
+
+</v-clicks>
+
+<div class="mt-4 p-4 bg-blue-100 rounded">
+💡 <strong>RAG = Smart context retrieval + Pattern completion with your data</strong>
+</div>
+
+---
+
+# 🎨 "Vibe Coding": Advanced Pattern Collaboration
+
+<div class="text-center">
+![Vibe Coding diagram](assets/vibe_code.png){.mx-auto .max-w-4xl}
+</div>
+
+<v-clicks>
+
+## Natural Language Programming as Pattern Completion
+- **"Fully give in to the vibes"** - let AI complete your development patterns
+- **"Focus on outcomes, not implementation"** - describe what you want, not how  
+- **"Talk to AI naturally"** - use conversational prompts instead of traditional coding
+- **"Accept All" mentality** - trust the AI's pattern recognition
+- **"Copy-paste error messages"** - let AI complete debugging patterns for you
+
+</v-clicks>
+
+<div class="mt-4 p-4 bg-purple-100 rounded">
+💡 <strong>Vibe Coding:</strong> Leveraging AI's pattern completion for intuitive development workflows
+</div>
+
+---
+
+# Understanding Context 📋
 
 ## What is Context?
-- Everything the AI "remembers"
-- Your conversation history
-- Documents you've shared
-- System instructions
+- **Context** = everything AI "remembers" in the current conversation
+- Think of it as AI's "working memory" for the task
+- Unlike humans, AI has no persistent memory between conversations
+
+<div class="grid grid-cols-2 gap-4 mt-6">
+
+<div class="p-4 bg-blue-100 rounded">
+
+## 📏 2025 Context Sizes
+- **Gemini 2.5 Pro**: 1M tokens
+- **GPT-5**: 400K tokens  
+- **Claude 4**: 200K tokens
+- *~1,667 pages = 1M tokens*
 
 </div>
 
-<div>
+<div class="p-4 bg-red-100 rounded">
 
-## Window Sizes
-- **GPT-4**: ~128K tokens
-- **Claude 3**: ~200K tokens  
-- **Gemini 1.5**: ~1M tokens
+## ⚠️ The Context Rot Problem
+- **MORE context ≠ BETTER AI**
+- Performance degrades with length
+- 10,000th token less reliable than 10th
+- AI gets "confused" with too much info
 
 </div>
 
 </div>
+
+---
+
+# Context Engineering 🏗️
 
 <v-clicks>
 
-- **Infinite chat illusion**: Web providers summarize/truncate old messages
-- **Context ↑ = Intelligence ↑**: More context = better responses
-- **Context poisoning**: Bad info early affects everything
+## The Solution to Context Rot
+- **Context selection**: Choose what matters most
+- **Context pruning**: Remove irrelevant information
+- **Context prioritization**: Put important info first
+- **Context summarization**: Compress when needed
+
+## Strategic Context Management:
+- **Lead with key info** - most important facts first
+- **Remove noise** - delete irrelevant details
+- **Chunk wisely** - break large contexts into focused pieces
+- **Refresh often** - start new conversations for major topics
 
 </v-clicks>
 
-**Image Placeholder**: Context window visualization with different model capacities
+<div class="mt-4 p-4 bg-blue-100 rounded">
+💡 <strong>Context Engineering:</strong> Curating the right information at the right time for better AI performance
+</div>
 
 ---
 layout: section
 ---
 
-# Part 2: LLM Providers 🏢
-## The Economics Behind Your AI
+# Part 2: The Current Landscape 🌐
+## Models, Providers, and Economics
+
+---
+
+# Leading Models in 2025 🚀
+
+<div class="grid grid-cols-2 gap-4">
+
+<div>
+
+## Multimodal Powerhouses 👁️📝
+- **Claude 4.1** (Anthropic) - 200K context
+- **GPT-5** (OpenAI) - 400K context  
+- **Gemini 2.5 Pro** (Google) - 1M context
+- All can read images, charts, documents
+- Advanced reasoning and tool use
+
+</div>
+
+<div>
+
+## Image Generation 🎨
+- **Most models**: Can only read images
+- **Google nano-banana** (Gemini 2.5 Flash): 
+  - Only model that can natively generate images
+  - Advanced editing and consistency
+  - $0.039 per image
+
+</div>
+
+</div>
 
 ---
 
@@ -214,69 +395,81 @@ layout: section
 
 </div>
 
-**Image Placeholder**: Provider ecosystem diagram with data flow
-
 ---
 
 # 💰 The Economics Truth
 
 <v-clicks>
 
-## Source Providers are Subsidizing You! 🎁
+## Real API Costs (OpenRouter 2025):
+- **GPT-5**: $1.25/M input, $10/M output tokens
+- **Claude 4.1**: $3-15/M input, $15-75/M output  
+- **Gemini 2.5 Pro**: $1.25-2.50/M input, $5-10/M output
+- **~1,667 pages = 1 million tokens** (600 tokens/page)
+
+## But Source Providers Subsidize You! 🎁
 - ChatGPT Plus: $20/month for millions of tokens
 - Claude Pro: $20/month for extensive usage
 - **They're losing money to gain market share**
 
 ## Middlemen Have Different Incentives ⚠️
-- More usage = higher costs for them
-- Hidden pre-prompts you don't see
-- Unknown context management
-- Less transparency
+- Your heavy usage = their higher costs
+- Hidden pre-prompts and context manipulation
+- Less transparency, unknown truncation
 
 </v-clicks>
 
 <div class="mt-4 p-4 bg-green-100 rounded">
-🎯 <strong>Recommendation:</strong> Use source providers when possible
+🎯 <strong>Recommendation:</strong> Use source providers when possible - they're subsidizing your usage!
 </div>
-
-**Image Placeholder**: Cost comparison infographic showing true costs vs subscription prices
-
----
-
-# 🚨 Middleman Issues
-
-<div class="grid grid-cols-2 gap-4">
-
-<div>
-
-## Hidden Problems
-- 🔒 **Pre-prompts** you can't see
-- 📝 **Context management** mysteries
-- 💸 **Cost scaling** with usage
-- 🔍 **No transparency** on processing
-
-</div>
-
-<div>
-
-## Questions to Ask
-- When do they truncate context?
-- What system prompts are added?
-- How much are you really using?
-- Can you export your data?
-
-</div>
-
-</div>
-
-**Image Placeholder**: Hidden costs and transparency comparison chart
 
 ---
 layout: section
 ---
 
-# Part 3: Agentic AI 🛠️
-## When AI Uses Tools
+# Part 3: The Evolution 🚀
+## From Chat to Action - Getting Things Done
+
+---
+
+# The Great Shift: Chat → Action 🔄
+
+<div class="grid grid-cols-2 gap-6">
+
+<div class="p-4 bg-gray-100 rounded">
+
+## 📝 Traditional Chatbots (2022)
+- **User:** "What's the weather?"
+- **AI:** "I can't check current weather"
+- **User:** frustrated 😤
+
+**Pattern:** Question → Response → Dead End
+
+</div>
+
+<div class="p-4 bg-green-100 rounded">
+
+## 🚀 Modern Agents (2025)
+- **User:** "What's the weather?"
+- **AI:** *calls weather API*
+- **AI:** "It's 72°F and sunny in SF"
+- **User:** "Send that to my team"
+- **AI:** *sends email* "Done! ✓"
+
+**Pattern:** Goal → Action Loop → Completion
+
+</div>
+
+</div>
+
+<v-clicks>
+
+## The Paradigm Shift:
+- From **information retrieval** to **task completion**
+- From **conversational** to **operational**
+- From **helpful assistant** to **digital worker**
+
+</v-clicks>
 
 ---
 
@@ -284,39 +477,221 @@ layout: section
 
 <v-clicks>
 
-- **Situational awareness**: Understanding current context
-- **Smart decision making**: Choosing appropriate actions
-- **Goal-oriented**: Working toward specific outcomes
-- **Error recovery**: Handling failures gracefully
+## The "Getting Things Done" Mindset
+- **Goal-oriented**: Focus on completing tasks, not just answering questions
+- **Persistent**: Continue working until the job is finished
+- **Interactive**: Ask for clarification, confirm actions
+- **Adaptive**: Handle errors, pivot when needed
+
+## Key Capabilities:
+- **Situational awareness**: Understanding current context and state
+- **Smart decision making**: Choosing appropriate actions and tools
+- **Error recovery**: Handling failures gracefully and trying alternatives
+- **Planning**: Breaking complex tasks into manageable steps
 
 </v-clicks>
 
 <div class="mt-8 p-4 bg-blue-100 rounded">
-💡 <strong>Think:</strong> A very capable assistant that can use computer tools
+💡 <strong>Think:</strong> A very capable assistant that can actually DO things, not just talk about them
 </div>
 
 ---
 
-# Tool Use Example 🔧
+# 👥 Specialized Agents & Role-Based AI
 
-```python
-def get_weather(location: str) -> str:
-    """Get current weather for a location"""
-    # API call to weather service
-    return f"Weather in {location}: 72°F, sunny"
+<div class="grid grid-cols-3 gap-4">
 
-def send_email(to: str, subject: str, body: str):
-    """Send an email"""
-    # Email sending logic
-    print(f"Email sent to {to}")
+<div class="p-4 bg-blue-100 rounded">
 
-# AI uses tools in sequence:
-weather = get_weather("San Francisco")
-send_email("friend@email.com", "Weather Update", 
-          f"Hey! {weather}. Perfect day for a walk!")
+## 🧪 QA Agent
+**Context:** Testing frameworks, quality metrics, bug patterns
+**Tools:** Test runners, coverage analysis, validation scripts
+**Prompting:** "As a QA specialist..."
+
+</div>
+
+<div class="p-4 bg-green-100 rounded">
+
+## 💻 Coder Agent  
+**Context:** Development environment, architecture docs, code standards
+**Tools:** IDE, git, linters, debuggers, deployment
+**Prompting:** "As a senior developer..."
+
+</div>
+
+<div class="p-4 bg-purple-100 rounded">
+
+## 📊 Data Scientist Agent
+**Context:** Statistical methods, domain knowledge, data pipelines
+**Tools:** Analysis libraries, visualization, ML frameworks
+**Prompting:** "As a data scientist..."
+
+</div>
+
+</div>
+
+<v-clicks>
+
+## Why Role-Based AI Works:
+- **Specialized context** - each agent has domain-specific knowledge and patterns
+- **Dedicated tools** - access to role-appropriate capabilities
+- **Consistent persona** - maintains expertise and perspective throughout conversation
+- **Better outcomes** - focused expertise > generic assistance
+
+## Multi-Agent Workflows:
+- **Coder** builds the feature → **QA** tests it → **Data Scientist** validates metrics
+- Each agent maintains its own context and tool access
+- **Collaboration through handoffs**, not single super-agent
+
+</v-clicks>
+
+---
+
+# Interactive Loops vs One-Shot Responses 🔄
+
+<div class="text-center mb-8">
+
+**Traditional:** User → AI → Response ⏹️
+
+**Modern Agent:** User → AI → Action → Check → Adjust → Action → Complete ✅
+
+</div>
+
+<v-clicks>
+
+## Why Interactive Loops Matter:
+- **Real tasks are complex** - rarely solved in one step
+- **Context changes** - new information affects the plan
+- **Errors happen** - need recovery and adjustment
+- **User feedback** - humans can guide and correct
+
+## Examples of Interactive Behavior:
+- "I found 3 restaurants. Which price range do you prefer?"
+- "The API failed. Let me try a different approach..."
+- "I've drafted the email. Should I send it or would you like changes?"
+
+</v-clicks>
+
+---
+layout: section
+---
+
+# Part 4: Behind the Scenes 🔧
+## What You Don't See in Web Interfaces
+
+---
+
+# The Hidden Complexity 🎭
+
+<v-clicks>
+
+## What Users See (ChatGPT/Claude Web):
+- Clean chat interface
+- "The AI is thinking..."
+- Final answer appears
+- **Looks like magic** ✨
+
+## What's Actually Happening:
+- LLM analyzes your request
+- **Decides which tools to call** (hidden from you)
+- Makes API calls to external services
+- **Processes results** and formats response
+- **All invisible to the user**
+
+</v-clicks>
+
+<div class="mt-4 p-4 bg-yellow-100 rounded">
+⚠️ <strong>The Illusion:</strong> Web interfaces hide the complexity to keep users comfortable, but this obscures how AI actually works
+</div>
+
+---
+
+# Concrete Example: Tool Calling in Action 🛠️
+
+## User Request: "What's the weather in Tokyo and send it to john@example.com"
+
+<div class="grid grid-cols-2 gap-4">
+
+<div class="p-4 bg-blue-100 rounded">
+
+## What You See:
+```
+User: What's the weather in Tokyo 
+and send it to john@example.com
+
+AI: I'll check the weather in Tokyo 
+and email it to John.
+
+Current weather in Tokyo: 23°C, 
+partly cloudy with light rain.
+
+I've sent this information to 
+john@example.com. ✓
 ```
 
-**Image Placeholder**: Tool use workflow diagram
+</div>
+
+<div class="p-4 bg-red-100 rounded">
+
+## What's Hidden:
+```json
+{
+  "reasoning": "User wants weather + email",
+  "function_calls": [
+    {
+      "name": "get_weather",
+      "arguments": {"location": "Tokyo, Japan"}
+    },
+    {
+      "name": "send_email",
+      "arguments": {
+        "to": "john@example.com",
+        "subject": "Tokyo Weather Update",
+        "body": "Current weather in Tokyo: 23°C, partly cloudy with light rain."
+      }
+    }
+  ]
+}
+```
+
+</div>
+
+</div>
+
+---
+
+# LLM Decision Making Process 🧠
+
+<v-clicks>
+
+## Step 1: Request Analysis
+```json
+{
+  "user_intent": "Get weather and send email",
+  "required_actions": ["weather_lookup", "email_sending"],
+  "parameters_needed": {
+    "location": "Tokyo",
+    "recipient": "john@example.com"
+  }
+}
+```
+
+## Step 2: Tool Selection
+```json
+{
+  "available_tools": ["get_weather", "send_email", "web_search", "calculator"],
+  "selected_tools": ["get_weather", "send_email"],
+  "execution_order": ["get_weather", "then send_email"]
+}
+```
+
+## Step 3: Execution & Response
+- LLM calls tools sequentially
+- Processes responses
+- Formats user-friendly reply
+- **User only sees the final result**
+
+</v-clicks>
 
 ---
 
@@ -324,8 +699,8 @@ send_email("friend@email.com", "Weather Update",
 
 <v-clicks>
 
-- **Standardized way** for AI to use tools
-- **Secure connections** to external services
+- **Standardized way** for AI to use tools safely
+- **Secure connections** to external services  
 - **Consistent interface** across different models
 - **Growing ecosystem** of compatible tools
 
@@ -336,11 +711,16 @@ send_email("friend@email.com", "Weather Update",
 ```mermaid
 graph LR
     A[AI Model] --> B[MCP Server]
-    B --> C[Tool 1]
-    B --> D[Tool 2]
-    B --> E[Tool 3]
+    B --> C[Weather API]
+    B --> D[Email Service]
+    B --> E[Database]
+    B --> F[File System]
 ```
 
+</div>
+
+<div class="mt-4 p-4 bg-green-100 rounded">
+🔌 <strong>MCP Benefits:</strong> Secure, standardized tool integration that works across different AI models
 </div>
 
 ---
@@ -353,8 +733,10 @@ graph LR
 
 ## The Math is Scary 📊
 - **90% accuracy model**: $(0.9)^{10} = 35\%$ success rate
-- **95% accuracy model**: $(0.95)^{10} = 60\%$ success rate
+- **95% accuracy model**: $(0.95)^{10} = 60\%$ success rate  
 - **99% accuracy model**: $(0.99)^{10} = 90\%$ success rate
+
+*Success rate for 10-step workflow*
 
 </div>
 
@@ -370,14 +752,163 @@ graph LR
 
 </div>
 
-**Image Placeholder**: Accuracy cascade visualization showing compound effects
+<v-clicks>
+
+## Why This Matters:
+- **Complex tasks require multiple tools**
+- **Each tool call is a potential failure point**
+- **99% accuracy isn't enough for production**
+- **Testing and validation are crucial**
+
+</v-clicks>
 
 ---
 layout: section
 ---
 
-# Part 4: Best Practices 💡
-## Communicating with AI
+# Part 5: The CLI Revolution 💻
+## Direct AI Integration and Power Workflows
+
+---
+
+# The Rise of AI CLI Tools 🚀
+
+<v-clicks>
+
+## 2025: The Year of AI CLIs
+- **Gemini CLI** - Google's official command line tool
+- **QWEN CLI** - Alibaba's Qwen model interface  
+- **Claude CLI** - Anthropic's desktop integration (hey, that's me! 👋)
+- **OpenAI CLI** - Direct GPT access
+- **Dozens more** - Every major AI provider now has CLI tools
+
+## Why the CLI Revolution?
+- **Direct system integration** - no browser needed
+- **Power user workflows** - automation and scripting
+- **Bypassing web limitations** - see the actual tool calls
+- **Local file access** - work with your actual files
+- **Scripting and automation** - integrate AI into workflows
+
+</v-clicks>
+
+---
+
+# CLI vs Web: The Power User Advantage ⚡
+
+<div class="grid grid-cols-2 gap-6">
+
+<div class="p-4 bg-red-100 rounded">
+
+## 🌐 Web Interface Limitations
+- Hidden tool calling
+- File upload restrictions  
+- Can't access local files directly
+- Limited automation capabilities
+- Context lost between sessions
+- No scripting integration
+- "Black box" experience
+
+</div>
+
+<div class="p-4 bg-green-100 rounded">
+
+## 💻 CLI Advantages
+- **Transparent tool usage**
+- **Direct file system access**
+- **Scriptable and automatable**  
+- **Integrate with existing workflows**
+- **See exactly what AI is doing**
+- **Custom tool development**
+- **Power user control**
+
+</div>
+
+</div>
+
+<v-clicks>
+
+## Example CLI Workflow:
+```bash
+# Ask Claude to analyze local code files
+claude analyze *.py --include-tests
+
+# Have AI write commit messages based on changes  
+git diff | claude "write a commit message for these changes"
+
+# Automated code review
+claude review PR-123 --output-format=markdown > review.md
+```
+
+</v-clicks>
+
+---
+
+# Power User Workflows 💪
+
+<v-clicks>
+
+## Data Analysis Pipeline:
+```bash
+# Claude processes local CSV files
+claude "analyze sales_data.csv and create summary" --output=json | \
+  jq '.insights' | \
+  claude "create visualization code for these insights" > viz.py
+```
+
+## Content Generation:
+```bash  
+# Batch process documentation
+for file in docs/*.md; do
+  claude "improve this documentation" < "$file" > "improved_$(basename $file)"
+done
+```
+
+## System Administration:
+```bash
+# AI-assisted log analysis
+tail -f /var/log/nginx/error.log | \
+  claude "analyze these errors and suggest fixes" --stream
+```
+
+</v-clicks>
+
+<div class="mt-4 p-4 bg-blue-100 rounded">
+💻 <strong>The Future:</strong> AI becomes a native part of your terminal workflow, not a separate web app
+</div>
+
+---
+
+# Direct Integration Paradigm 🔗
+
+<v-clicks>
+
+## Traditional: Context Switching
+1. Work in terminal/IDE
+2. Copy error message
+3. Switch to web browser  
+4. Paste into ChatGPT
+5. Read response
+6. Switch back to terminal
+7. Apply solution
+
+## Modern CLI: Native Integration
+1. Work in terminal/IDE
+2. `claude fix "error message"`
+3. Solution applied directly
+4. Keep working
+
+</v-clicks>
+
+<div class="mt-8 p-4 bg-green-100 rounded">
+🎯 <strong>Result:</strong> AI becomes an extension of your thinking, not an interruption to your workflow
+</div>
+
+---
+layout: section
+---
+
+# Part 6: Practical Implementation 💡
+## Communication, Automation, and Best Practices
 
 ---
 
@@ -426,7 +957,15 @@ layout: section
 
 </div>
 
-**Image Placeholder**: Communication flow diagram showing good vs bad instruction patterns
+<v-clicks>
+
+## Key Principles:
+- **Be explicit** - don't assume AI knows context
+- **Break down tasks** - step-by-step instructions
+- **Provide examples** - show the format you want
+- **Check understanding** - ask AI to confirm the plan
+
+</v-clicks>
 
 ---
 
@@ -444,38 +983,17 @@ layout: section
 - AI seems "confused"
 - Major direction changes
 
+## Smart Context Techniques:
+- **Summarize previous work** before adding new requests
+- **Reference specific parts** - "In step 3 above..." 
+- **Use structured formats** - bullet points, numbered lists
+- **Separate concerns** - one conversation per major topic
+
 </v-clicks>
 
 <div class="mt-4 p-4 bg-yellow-100 rounded">
 ⚠️ <strong>Remember:</strong> AI might think new context is ALL the context
 </div>
-
----
-
-# Micro-Management is Required 👔
-
-<v-clicks>
-
-- **Break down complex tasks** into smaller steps
-- **Check progress frequently** rather than waiting
-- **Provide examples** of expected outputs
-- **Be ready to course-correct** when things go wrong
-- **Use structured prompts** for consistency
-
-</v-clicks>
-
-<div class="mt-8 p-4 bg-blue-100 rounded">
-💡 <strong>Think project management, not magic wand</strong>
-</div>
-
-**Image Placeholder**: Communication meme from internet_assets showing good vs bad prompting
-
----
-layout: section
----
-
-# Part 5: Business Applications 🏭
-## When to Automate (and When Not To)
 
 ---
 
@@ -507,214 +1025,20 @@ layout: section
 
 </div>
 
-**Image Placeholder**: Automation readiness matrix with traffic light system
-
----
-
-# The Big Data Lesson 📊
-
 <v-clicks>
 
-## Remember the Big Data Era?
-- Everyone wanted "insights from data"
-- Many failed because data wasn't ready
-- Infrastructure wasn't mature
-- ROI didn't materialize
-
-## Same Pattern with AI:
-- Everyone wants to "automate with AI"
-- **Question**: Is your process automation-ready?
-- **Question**: Do you understand the gaps?
-
-</v-clicks>
-
-<div class="mt-4 p-4 bg-orange-100 rounded">
-⚠️ <strong>Don't repeat Big Data mistakes with AI</strong>
-</div>
-
----
-
-# Cost/Reward/Risk Matrix 💰
-
-<div class="grid grid-cols-3 gap-4">
-
-<div class="p-4 bg-green-100 rounded">
-
-## 💰 Costs
-- Development time
-- Infrastructure setup
-- Maintenance overhead
-- Training requirements
-- Error correction
-
-</div>
-
-<div class="p-4 bg-blue-100 rounded">
-
-## 🎁 Rewards  
-- Time savings
-- Consistency improvements
-- Scale enablement
-- Quality enhancement
-- Cost reduction
-
-</div>
-
-<div class="p-4 bg-red-100 rounded">
-
-## ⚠️ Risks
-- Automation failures
-- Quality degradation
-- Dependency creation
-- Security vulnerabilities
-- Regulatory issues
-
-</div>
-
-</div>
-
-**Image Placeholder**: Cost/reward/risk assessment framework diagram
-
----
-layout: section
----
-
-# Part 6: Core Concepts 🎯
-## The Fundamentals
-
----
-
-# 🎯 AI is "Finish My Sentence"
-
-<v-clicks>
-
-## The Fundamental Nature
-- AI predicts the next word/token
-- Everything builds from this simple principle
-- Not reasoning, not understanding—**pattern completion**
-
-## This Explains:
-- Why AI can seem magical but make basic errors
-- Why context matters so much
-- Why prompting techniques work
-- Why AI excels at format following
-
-</v-clicks>
-
-<div class="mt-8 p-4 bg-purple-100 rounded">
-💡 <strong>Understanding this changes how you use AI</strong>
-</div>
-
----
-
-# AI-Friendly Formats 📄
-
-<div class="grid grid-cols-2 gap-6">
-
-<div class="p-4 bg-green-100 rounded">
-
-## ✅ AI Loves These
-- **Plain text** (.txt)
-- **Markdown** (.md)  
-- **PDF** (okay)
-- **CSV** data
-- **JSON** structures
-
-</div>
-
-<div class="p-4 bg-red-100 rounded">
-
-## ❌ AI Struggles With
-- **PowerPoint** (.ppt)
-- **Word docs** (.docx)
-- **Videos**
-- **Complex images**
-- **Proprietary formats**
-
-</div>
-
-</div>
-
-<v-clicks>
-
-- **Structure helps**: Headers, lists, clear formatting
-- **Context helps**: Descriptive filenames and metadata
-- **Text wins**: If it can be text, make it text
+## The Big Data Lesson:
+- Remember the Big Data era hype?
+- Many failed because **processes weren't ready**
+- **Same pattern with AI automation**
+- Ask: "Is my process actually automation-ready?"
 
 </v-clicks>
 
 ---
 
-# Prompt Engineering Essentials 🛠️
 
-<v-clicks>
 
-## Key Techniques:
-- **Role play**: "You are an expert data analyst..."
-- **Examples**: Show the format you want
-- **Step-by-step**: Break down complex tasks
-- **Context first**: Provide background before asking
-- **Output format**: Specify exactly what you want
-
-## Advanced Concepts:
-- **RAG** (Retrieval Augmented Generation)
-- **Vector databases** for similarity search
-- **Context rot** management
-- **Chain of thought** prompting
-
-</v-clicks>
-
-**Image Placeholder**: Ctrl+F vs vector search comparison demonstration
-
----
-
-# Learning and Usage Tips 📚
-
-<div class="grid grid-cols-2 gap-6">
-
-<div>
-
-## 🎓 Learning Approach
-- **Chat to learn**: Use AI as a tutor
-- **Read docs**: Understand your tools
-- **Experiment**: Try different approaches
-- **Iterate**: Refine your prompts
-
-</div>
-
-<div>
-
-## 🔧 Usage Approach  
-- **Feasibility studies**: "What can be done?"
-- **Prototype first**: Test before committing
-- **Structure projects**: AI works better with organization
-- **Manage context**: Start fresh when needed
-
-</div>
-
-</div>
-
----
-
-# The AI Landscape Battle 🏟️
-
-<v-clicks>
-
-## It's Not Just About Models
-- **Models** improve incrementally
-- **User experience** differentiates  
-- **Tool integration** creates value
-- **Context management** matters most
-
-## Success Factors:
-- Quality of tools and integrations
-- Ease of use and workflow fit
-- Context window management
-- Reliability and accuracy
-
-</v-clicks>
-
----
 
 # Learning Resources 📖
 
@@ -731,6 +1055,11 @@ Official tutorials and best practices
 - Understand capabilities and limitations
 - Learn the specific syntax and patterns
 
+## 💻 **Try CLI Tools**
+- Install Claude CLI, Gemini CLI, or similar
+- Experience direct AI integration
+- Build AI into your actual workflows
+
 </div>
 
 ---
@@ -739,12 +1068,14 @@ Official tutorials and best practices
 
 <v-clicks>
 
-1. 🧠 **"Thinking" isn't thinking** - but more tokens = better results
-2. 💰 **Use source providers** - they're subsidizing your usage  
-3. 🛠️ **Tool accuracy compounds** - small improvements matter hugely
-4. 🤖 **Treat AI like AuDHD** - smart but needs explicit communication
-5. 📊 **Automation readiness** - don't repeat Big Data mistakes
-6. 🎯 **Feasibility mindset** - ask "what can be done?"
+1. 🎯 **"Finish my sentence"** - understanding this fundamental changes everything
+2. 🚀 **Chat → Action evolution** - AI now gets things done, not just answers questions  
+3. 🔧 **Behind the scenes complexity** - web interfaces hide the tool-calling magic
+4. 💻 **CLI revolution** - direct integration beats context switching
+5. 💰 **Use source providers** - they're subsidizing your usage
+6. 🛠️ **Tool accuracy compounds** - small improvements matter hugely
+7. 🤖 **Treat AI like AuDHD** - smart but needs explicit communication
+8. 📊 **Automation readiness** - don't repeat Big Data mistakes
 
 </v-clicks>
 
