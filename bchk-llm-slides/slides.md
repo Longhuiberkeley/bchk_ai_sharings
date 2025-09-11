@@ -1,6 +1,6 @@
 ---
 theme: seriph
-background: assets/image.png
+background: ./assets/image.png
 class: text-center
 highlighter: shiki
 lineNumbers: false
@@ -248,7 +248,7 @@ than to **"Let's do homework"**
 # 🎨 "Vibe Coding": Advanced Pattern Collaboration
 
 <div class="text-center">
-![Vibe Coding diagram](assets/vibe_code.png){.mx-auto .max-w-4xl}
+<img src="./assets/vibe_code.png" class="mx-auto max-w-4xl" />
 </div>
 
 <v-clicks>
@@ -329,6 +329,31 @@ layout: section
 
 # Part 2: The Current Landscape 🌐
 ## Models, Providers, and Economics
+
+---
+
+# Expectations vs Reality in Requirements 🧩
+
+<div class="grid grid-cols-2 gap-6 items-center">
+
+<div>
+
+## Communication/Expectation Mismatch
+- Ambiguous requirements → divergent outcomes
+- Missing acceptance criteria → surprises late
+- Visuals beat words for alignment
+
+<div class="mt-4 p-4 bg-yellow-100 rounded">
+💡 <strong>Tip:</strong> Write user stories with examples and "done" checks.
+</div>
+
+</div>
+
+<div class="text-center">
+<img src="./assets/req_meme.jpg" alt="Expectation vs reality meme" class="mx-auto max-w-xl rounded shadow" />
+</div>
+
+</div>
 
 ---
 
