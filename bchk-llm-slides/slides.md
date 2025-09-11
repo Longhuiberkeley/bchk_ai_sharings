@@ -248,12 +248,13 @@ than to **"Let's do homework"**
 # 🎨 "Vibe Coding": Advanced Pattern Collaboration
 
 <div class="text-center">
-<img src="./assets/vibe_code.png" class="mx-auto max-w-4xl" />
+<img src="./assets/vibe_code.png" alt="Vibe Coding workflow" class="mx-auto max-w-4xl rounded shadow" />
 </div>
+
+## Natural Language Programming as Pattern Completion
 
 <v-clicks>
 
-## Natural Language Programming as Pattern Completion
 - **"Fully give in to the vibes"** - let AI complete your development patterns
 - **"Focus on outcomes, not implementation"** - describe what you want, not how  
 - **"Talk to AI naturally"** - use conversational prompts instead of traditional coding
@@ -332,30 +333,6 @@ layout: section
 
 ---
 
-# Expectations vs Reality in Requirements 🧩
-
-<div class="grid grid-cols-2 gap-6 items-center">
-
-<div>
-
-## Communication/Expectation Mismatch
-- Ambiguous requirements → divergent outcomes
-- Missing acceptance criteria → surprises late
-- Visuals beat words for alignment
-
-<div class="mt-4 p-4 bg-yellow-100 rounded">
-💡 <strong>Tip:</strong> Write user stories with examples and "done" checks.
-</div>
-
-</div>
-
-<div class="text-center">
-<img src="./assets/req_meme.jpg" alt="Expectation vs reality meme" class="mx-auto max-w-xl rounded shadow" />
-</div>
-
-</div>
-
----
 
 # Leading Models in 2025 🚀
 
@@ -949,6 +926,31 @@ layout: section
 - 😴 **Forgetful** without proper structure
 - 📝 **Needs explicit communication** and clear steps
 - 🎯 **Excels with detailed instructions**
+
+</div>
+
+---
+
+# Expectations vs Reality in Requirements 🧩
+
+<div class="grid grid-cols-2 gap-6 items-center">
+
+<div>
+
+## Communication/Expectation Mismatch
+- Ambiguous requirements → divergent outcomes
+- Missing acceptance criteria → surprises late
+- Visuals beat words for alignment
+
+<div class="mt-4 p-4 bg-yellow-100 rounded">
+💡 <strong>Tip:</strong> Write user stories with examples and "done" checks.
+</div>
+
+</div>
+
+<div class="text-center">
+<img src="./assets/req_meme.jpg" alt="Expectation vs reality meme" class="mx-auto max-w-xl rounded shadow" />
+</div>
 
 </div>
 
