@@ -44,7 +44,7 @@ The POINT that I want that session HIGHLIGHT would have ** in front of it
     - Importance of tool use accuracy,
       - Eg, if one prompt uses tool 10 times, for a model that has acc 0.9, the chance of it going smoothly is (0.9)^10. As compared to a 0.95 model, (0.95)^10
 - Best practices and Recommendations
-  - You can assume LLM is a very smart person with AuDHD (Autism + ADHD)
+  - You can assume LLM is a very smart person with AuDHD (Autism + ADHD), and you will need to 
     - AuDHD: Forgetful, and need explicit communication
       - Eg, BAD. Cook the egg. GOOD. Heat up the pan to N degree. Put M mL of oil. Crack the egg. Stir til X. Finish. 
       - If you stop the program midway and provide more context, the AI might just think your new context is all there is. Not a bulletproof plan: Say "I agree with your plan. Here's some additional context that might help you"
@@ -54,4 +54,31 @@ The POINT that I want that session HIGHLIGHT would have ** in front of it
     - Throwback to good old Big Data error. When everyone wants to get some insight on their business (analytics), is your data/ pipeline ripe for automation/ data analysis? Can you identify the gaps?
   - Should you actually automate those work? What's your cost/ reward/ risk matrix looking? 
   - Checklist for LLM automation:
-    -  
+-  
+
+
+Less organized thoughts:
+
+Introduce how AI is essentially just "finish my setence" 
+Introduce the idea of AI friendly format, eg, .txt, .md, no .ppt, no .docx. no video, , pdf is okay; etc
+What's prompt engineering, context engineering, context rot, RAG, what's some common vector base db, 
+Show example of ctrl +F vs vector approach
+
+How we can use AI to learn anything just by chating. 
+
+Engineer perspective: it's good to read a bit on the tool you are using. 
+
+How there are the battle of the *model, and there's battle of user experience, and the tools for AI.
+
+Prompt tips: think about the context windows, like start new chat here and there are recommended. By default convo don't go to another chat session. 
+prompt by role play. AI good at role. 
+Prompt more like feasibility for complicated project. 
+Since you are micro-managing the AI, the structure is important. Eg, project (folder) structure 
+
+AI prompt is kinda like communication issues, see the meme in internet assets
+
+For users, are you ready to micro manage the AI for complicated things? 
+
+Some interesting learning resources: 
+https://ocw.mit.edu/courses/mas-s60-how-to-ai-almost-anything-spring-2025/
+Claude YouTube channel 

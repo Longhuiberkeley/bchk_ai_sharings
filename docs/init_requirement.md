@@ -11,3 +11,5 @@ Requirements:
 - Use pandocs or something. Use uv to manage this project folder
 - Slides have to look nice visually. Encourge using Emoji, or icon like thing to make a deck looks better
 - Slides have to make sense, content sequence wise 
+- Identify where we should have some images/ charts/ etc. You can either get the image yourself, or ask me to get it
+- USE https://sli.dev/guide/ as the slide engine. Please follow the syntax. 
